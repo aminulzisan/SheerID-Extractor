@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "SheerID URL Extractor",
+  "version": "1.0.0",
+  "description": "Extract SheerID verification form URLs, program IDs, and verification IDs from any webpage.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "webNavigation"
+  ],
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_title": "Extract SheerID Form URL",
+    "default_icon": {
+      "16": "assets/icons/icon-16.png",
+      "32": "assets/icons/icon-32.png",
+      "48": "assets/icons/icon-48.png",
+      "128": "assets/icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icons/icon-16.png",
+    "32": "assets/icons/icon-32.png",
+    "48": "assets/icons/icon-48.png",
+    "128": "assets/icons/icon-128.png"
+  }
+}
+

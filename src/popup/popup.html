@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SheerID URL Extractor</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M10 5H6.5A2.5 2.5 0 0 0 4 7.5v10A2.5 2.5 0 0 0 6.5 20h10a2.5 2.5 0 0 0 2.5-2.5V14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path d="M13.5 10.5 20 4m0 0h-5m5 0v5" stroke="var(--accent-sage)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title">SheerID Extractor</h1>
+          <span class="brand-host" id="pageHost">Current tab</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="rescanBtn"
+          title="Rescan current page"
+          aria-label="Rescan current page"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20 11a8.1 8.1 0 0 0-15.5-2M4 5v4h4M4 13a8.1 8.1 0 0 0 15.5 2M20 19v-4h-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="status-bar" id="statusBar">
+      <div class="status-left">
+        <span class="status-dot" id="statusDot" aria-hidden="true"></span>
+        <span class="status-text" id="statusText">Scanning page…</span>
+      </div>
+
+      <div class="segmented" id="urlModeToggle" role="group" aria-label="URL format" hidden>
+        <button type="button" class="seg-btn is-active" data-mode="full" id="modeFullBtn">Full</button>
+        <button type="button" class="seg-btn" data-mode="clean" id="modeCleanBtn">Clean</button>
+      </div>
+    </div>
+
+    <main class="content" id="contentArea" aria-live="polite"></main>
+
+    <footer class="footer" id="footerBar" hidden>
+      <span class="footer-meta" id="footerMeta"></span>
+      <div class="footer-actions">
+        <button type="button" class="text-btn" id="deepScanBtn" hidden>Deep scan scripts</button>
+        <button type="button" class="text-btn" id="copyAllBtn" hidden>Copy all</button>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
+
